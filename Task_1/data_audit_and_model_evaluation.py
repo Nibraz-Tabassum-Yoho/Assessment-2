@@ -204,10 +204,10 @@ errors = pd.DataFrame({
 errors = errors[
     errors["Actual"] != errors["Predicted"]
 ].copy()
-
 errors["reason"] = (
     "Ambiguous or overlapping vocabulary between categories."
 )
+
 errors.to_csv(OUTPUT_DIR / "misclassified_tickets.csv",index=False)
 
 print("\nMisclassified tickets:")
