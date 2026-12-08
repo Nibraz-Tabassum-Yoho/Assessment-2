@@ -1,0 +1,11 @@
+2 queries where semantic search wins 
+
+1: Login problem
+- Query: "I cannot log in"
+- Semantic search can identify a question such as "How do I reset my company password?"
+- It understands the relationship between login problems and password recovery.
+
+2: Work from home
+- Query: "work from home rules"
+- Semantic search can identify "Where can I find work from home policy?"
+- It understands that rules and policies have related meanings.
