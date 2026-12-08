@@ -1,0 +1,13 @@
+DATA AUDIT REPORT
+
+Rows before cleaning: 46
+Rows after cleaning: 38
+Missing percentage: 3.26%
+Duplicate records: 5
+
+Category balance:
+
+category
+Billing      13
+Technical    13
+Account      12
