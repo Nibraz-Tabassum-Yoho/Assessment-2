@@ -226,7 +226,7 @@ for ax, cm, title in [
 ]:
     ax.imshow(cm, cmap="Blues")
     ax.set_title(title)
-    ax.set_xticks(range(len(labels)), labels, rotation=30)
+    ax.set_xticks(range(len(labels)), labels)
     ax.set_yticks(range(len(labels)), labels)
     ax.set_xlabel("Predicted")
     ax.set_ylabel("Actual")
