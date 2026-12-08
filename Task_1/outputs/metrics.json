@@ -1,0 +1,45 @@
+{
+    "baseline_accuracy": 0.25,
+    "baseline_macro_f1": 0.13333333333333333,
+    "model_accuracy": 0.75,
+    "model_macro_f1": 0.719047619047619,
+    "labels": [
+        "Account",
+        "Billing",
+        "Technical"
+    ],
+    "baseline_confusion_matrix": [
+        [
+            2,
+            0,
+            0
+        ],
+        [
+            3,
+            0,
+            0
+        ],
+        [
+            3,
+            0,
+            0
+        ]
+    ],
+    "model_confusion_matrix": [
+        [
+            1,
+            0,
+            1
+        ],
+        [
+            1,
+            2,
+            0
+        ],
+        [
+            0,
+            0,
+            3
+        ]
+    ]
+}

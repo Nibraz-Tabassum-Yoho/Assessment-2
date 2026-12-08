@@ -1,0 +1,3 @@
+Text,Actual,Predicted,reason
+There is an extra charge on my account,Billing,Account,Ambiguous or overlapping vocabulary between categories.
+How do I enable two factor authentication,Account,Technical,Ambiguous or overlapping vocabulary between categories.

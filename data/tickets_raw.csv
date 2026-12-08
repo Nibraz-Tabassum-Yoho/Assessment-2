@@ -1,0 +1,47 @@
+text,category
+I was charged twice for my subscription,Billing
+My refund has not arrived,Billing
+Invoice contains an incorrect amount,BILLING
+Please send my payment receipt,Billing
+I need to update my billing address,Billing
+My card was charged after cancellation,Billing
+The subscription renewal fee is incorrect,Billing
+I cannot find the tax amount on my invoice,Billing
+Please reverse the duplicate payment,billing
+I want to change my payment method,Billing
+Payment failed but money was deducted,Billing
+Please send last month's invoice,Billing
+There is an extra charge on my account,Billing
+Application crashes when I open dashboard,Technical
+Server error while uploading documents,Technical
+Website is loading very slowly,TECHNICAL
+Mobile app cannot connect to server,Technical
+Export button is not downloading reports,Technical
+Notifications stopped working,Technical
+Error while saving profile changes,Technical
+Dashboard chart displays incorrect values,Technical
+API returns a timeout error,Technical
+I cannot attach files to support ticket,technical
+Search page freezes when I enter a query,Technical
+Browser displays a blank page,Technical
+Application is not syncing data,Technical
+I forgot my password,Account
+Please unlock my account,Account
+I want to change my registered email,Account
+How do I enable two factor authentication,ACCOUNT
+My account has been deactivated,Account
+I need to update my phone number,Account
+Please delete my old account,Account
+My verification code has expired,Account
+How can I change my profile name,Account
+I want to invite a new team member,Account
+Please help me recover my account,Account
+I want to change my username,Account
+I was charged twice for my subscription,Billing
+I need to update my billing address,Billing
+Server error while uploading documents,Technical
+Please unlock my account,Account
+How can I change my profile name,Account
+,Billing
+Application keeps disconnecting,
+Please update profile details,
