@@ -5,7 +5,7 @@ from sentence_transformers import SentenceTransformer
 
 ROOT = Path(__file__).resolve().parents[1]
 
-DATA_PATH = ROOT / "data" / "faqs.csv"
+DATA_PATH = ROOT / "Task_2" / "data" / "faqs.csv"
 
 OUTPUT_DIR = (ROOT / "Task_2")
 
@@ -126,4 +126,4 @@ for query in test_queries:
     })
 # STEP 8: SAVE COMPARISON
 result_df = pd.DataFrame(comparison_results)
-result_df.to_markdown("Assessment-2/Task_2/search_comparison.md",index=False)
+result_df.to_markdown("Task_2/search_comparison.md",index=False)
